@@ -2,7 +2,7 @@
 
 **`Desenvolvedora Front-End`**
 
-Me chamo Hellen Pinheiro, tenho 30 anos e sou natural de Campinas - São Paulo. Concluí minha primeira graduação em Gestão de Políticas Públicas (USP), e agora estou me dedicando a programar, principalmente Front-End. Atualmente, estou cursando Bacharel em Tecnologia da Informação na Univesp e pós em Gerenciamento de Projetos pela PUCMinas.
+Me chamo Hellen Pinheiro, tenho 30 anos e sou natural de Campinas - São Paulo. Concluí minha primeira graduação em Gestão de Políticas Públicas (USP), e agora estou aprendendo a programar. Atualmente, estou cursando Bacharel em Tecnologia da Informação na Univesp e pós em Gerenciamento de Projetos pela PUCMinas.
 
 <p align="left">
     <a href="https://github.com/helloitshellen?tab=repositories&sort=stargazers">

@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Hellen Pinheiro
 
-**`Desenvolvedora Front-End`**
+**`Estudante em desenvolvimento Front-End`**
 
 Me chamo Hellen Pinheiro, tenho 30 anos e sou natural de Campinas - São Paulo. Concluí minha primeira graduação em Gestão de Políticas Públicas (USP), e agora estou aprendendo a programar. Atualmente, estou cursando Bacharel em Tecnologia da Informação na Univesp e pós em Gerenciamento de Projetos pela PUCMinas.
 
